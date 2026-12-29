@@ -40,10 +40,13 @@ You can use any mix of them, or all 13 together.
 
 | Ingredients | Where to get them |
 |---|---|
-| **2 Cond.Up + 2 Urchin** (the easy one) | Cond.Up: Hanz's shop in TownShip, 1000Z each. Urchin: item shops that also sell Worm and Shrimp for fishing, 10Z each. |
-| **3 SprRib + 1 Dinker** | SprRib: hunting. Dinker: have the cook make it with 2 Cond.Up. |
+| **2 Cond.Up + 2 Urchin** (the easy one) | Cond.Up: Hanz's shop, once you invite Hanz to TownShip, 1000Z each. Urchin: item shops in HomeTown, SimaFort, Tunlan and FarmTown, 10Z each. |
+| **2 Dinker + 2 Urchin** (the cheapest) | Dinker: have the cook make it with 2 Urchin, 1 Frizbee and 1 HelpBL. Frizbee: item shop in Guntz, 100Z. HelpBL: most item shops, 50Z. |
+| **3 SprRib + 1 Dinker** | SprRib: hunting. Dinker: as above, or with 2 Cond.Up. |
 
-Save before you cook: a dish can sometimes go wrong and turn into Charcoal.
+Save before you cook: a dish can always go wrong and turn into Charcoal.
+
+There are 401 mixes in all. For how cooking works and the best recipe for every item, read the [Recipe Guide (SNES)](https://gamefaqs.gamespot.com/gba/550865-breath-of-fire-ii/faqs/80519) by Zanix00.
 
 **Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. The Beak comes back after a while, even if you beat it. That is how the original game works; the patches don't change it.
 
@@ -100,6 +103,6 @@ patches change the same part of the game, a red line tells you which ones.
 
 Patches by Ivan.
 
-The MoonDrop fix comes from the Recipe Guide (SNES) by [Zanix00](https://gamefaqs.gamespot.com/community/Zanix00) on GameFAQs. Thank you!
+The MoonDrop fix comes from the [Recipe Guide (SNES)](https://gamefaqs.gamespot.com/gba/550865-breath-of-fire-ii/faqs/80519) by [Zanix00](https://gamefaqs.gamespot.com/community/Zanix00) on GameFAQs, which quotes an earlier, unsigned text about the game's cooking code. The shop and recipe tips also come from that guide. Thank you!
 
 Breath of Fire II is a game by Capcom. This is an unofficial fan project, not affiliated with Capcom.
