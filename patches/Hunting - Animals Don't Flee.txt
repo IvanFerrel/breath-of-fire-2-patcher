@@ -1,0 +1,1 @@
+Animals no longer escape when they reach the edge of the screen. Careful with the Grizzly and the Beak: if one touches you, a random battle starts, and after it you are sent out to the world map.

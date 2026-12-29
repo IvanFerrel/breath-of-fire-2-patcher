@@ -1,0 +1,1 @@
+Hunting a lot leaves leftover data behind, and the game could freeze later when a random battle started. This fixes it.

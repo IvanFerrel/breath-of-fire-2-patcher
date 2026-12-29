@@ -1,0 +1,69 @@
+# Breath of Fire II (SNES) – Patcher
+
+A small Windows program that adds quality of life improvements and fixes to **Breath of Fire II** (USA, Super Nintendo).
+Tick the ones you want and it creates a patched copy of your ROM. More patches will be added over time.
+
+| The patcher | Breath of Fire II |
+|---|---|
+| ![The patcher window](screenshots/02_patcher.png) | ![Title](screenshots/01_title.png) |
+
+## Patches in v1.0
+
+| Patch | What it does |
+|---|---|
+| **DivideBL Opens Fusion Menu** | Using a DivideBL item opens the fusion menu. |
+| **Fishing - Fish Caught at 0 HP** | A fish is caught as soon as its HP reaches 0. |
+| **Full EXP for Everyone** | Each party member gets the full EXP from a battle instead of a split share. |
+| **Hold B to Run** | Hold B while walking to move faster. |
+| **Hunting - Animals Don't Flee** | Animals no longer escape when they reach the edge of the screen. |
+| **Hunting - Freeze Fix** | Hunting a lot leaves leftover data behind, and the game could freeze later when a random battle started. This fixes it. |
+| **L Turns Off Encounters** | Press L to turn random battles off. Press L again to turn them back on. |
+| **Save and Change in Options** | Save the game or swap party members from the Options menu. |
+| **Sculptor Finishes Fast** | The sculptor finishes the work without the long wait. |
+| **Sort Bank Storage** | Lets you sort the items you keep at the bank. |
+| **TownShip - Recruit Everyone** | You can recruit every TownShip tenant instead of having to choose between them. |
+| **TownShip - Shopkeepers in Normal Rooms** | Tenants who run a shop were sent to a different room. Now they move into the normal one. |
+
+You can use any mix of them, or all 12 together.
+
+**Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. That is how the original game works; the patches don't change it.
+
+| Save and Change in Options | Change: swap party members |
+|---|---|
+| ![Options menu with Save and Change](screenshots/03_options.png) | ![Party change screen](screenshots/04_change.png) |
+
+## How to use it
+
+1. Download the zip from [Releases](../../releases) and extract it. No game is provided.
+2. Open `Bof2Patcher.exe` and choose your ROM. A green line means it is the right one.
+3. Tick the patches you want and press **Create patched ROM**. Your original ROM is never changed.
+
+To change your choice later, run the program again on the **original** ROM with the new ticks.
+
+It needs Windows 10 or 11 and nothing to install. The program is not signed, so Windows may show a warning the first time
+you open it. The full source code is in the `source` folder. On other systems you can apply the `.ips` files from the
+`patches` folder of the zip with any IPS patcher.
+
+| ROM | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|
+| Breath of Fire II (USA).sfc, no header | 3,145,728 | 67CDACC5 | e1ff1ed4ad5dbdbe86774920dfb5e9d4 | 1f7707e606b7e9fa8fb3908bbddfcb5dea93d776 |
+
+A 512-byte copier header is removed automatically.
+
+**Saved games:** emulators match the save to the ROM by file name. To keep yours, copy the .srm file and give it the same
+name as the new ROM. Keep a backup of it.
+
+## Adding your own patches
+
+Press **Add a patch...** and choose any `.ips` made from the clean USA ROM, or drag it onto the window. If two ticked
+patches change the same part of the game, a red line tells you which ones.
+
+## Known issues
+
+- **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
+- Tried in the game so far for v1.0: Hold B to Run, and Save and Change in Options. The game also boots and starts a new game with all 12 patches together. If another patch misbehaves, please open an [issue](../../issues).
+- The patches are for the original USA game. They are not meant for the retranslation or other hacks.
+
+## Credits
+
+Patches by Ivan. Breath of Fire II is a game by Capcom. This is an unofficial fan project, not affiliated with Capcom.

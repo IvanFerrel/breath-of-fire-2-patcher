@@ -1,0 +1,1 @@
+You can recruit every TownShip tenant instead of having to choose between them.
