@@ -56,7 +56,7 @@ you open it. The full source code is in the `source` folder. On other systems yo
 
 | ROM | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
-| Breath of Fire II (USA).sfc, no header | 3,145,728 | 67CDACC5 | e1ff1ed4ad5dbdbe86774920dfb5e9d4 | 1f7707e606b7e9fa8fb3908bbddfcb5dea93d776 |
+| Breath of Fire II (USA).sfc (No-Intro), no header | 3,145,728 | 67CDACC5 | e1ff1ed4ad5dbdbe86774920dfb5e9d4 | 1f7707e606b7e9fa8fb3908bbddfcb5dea93d776 |
 
 A 512-byte copier header is removed automatically.
 
