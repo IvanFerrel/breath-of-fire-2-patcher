@@ -1,1 +1,1 @@
-Lets you sort the items you keep at the bank.
+Pick Sort at the bank and the items you keep there are put in order for you.

@@ -20,7 +20,7 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 | **L Turns Off Encounters** | Press L and any D-pad direction to turn random battles off: you hear the game's OK sound. Do it again to turn them back on: you hear the error sound. |
 | **Save and Change in Options** | Save and change party members whenever you want from the Options menu, just like at a dragon statue. No more walking back to get the character whose skill or magic you need. |
 | **Sculptor Finishes Fast** | The sculptor normally needs 10 minutes of play time to finish the statue. Now it is ready as soon as you leave and come back. |
-| **Sort Bank Storage** | Lets you sort the items you keep at the bank. |
+| **Sort Bank Storage** | Pick Sort at the bank and the items you keep there are put in order for you. |
 | **TownShip - Recruit Everyone** | You can recruit every TownShip tenant instead of having to choose between them. |
 | **TownShip - Shopkeepers in Normal Rooms** | Tenants who run a shop were sent to a different room. Now they move into the normal one. |
 
