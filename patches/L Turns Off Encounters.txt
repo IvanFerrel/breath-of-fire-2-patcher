@@ -1,1 +1,1 @@
-Press L and any D-pad direction to turn random battles off: you hear the game's OK sound. Do it again to turn them back on: you hear the error sound.
+Press L to turn random battles off: you hear the game's OK sound, and the enemy at the top of the menu falls asleep. Press L again to turn them back on: you hear the error sound, and the menu shows the encounter rate of the area again.

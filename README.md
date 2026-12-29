@@ -30,7 +30,7 @@ To update, run the program on the **original** ROM, not on a game that is alread
 | **Hold B to Run** | Hold B while walking to move faster. |
 | **Hunting - Animals Don't Flee** | Animals no longer escape when they reach the edge of the screen. |
 | **Hunting - Freeze Fix** | Hunting a lot leaves leftover data behind, and the game could freeze later when a random battle started. This fixes it. |
-| **L Turns Off Encounters** | Press L and any D-pad direction to turn random battles off: you hear the game's OK sound. Do it again to turn them back on: you hear the error sound. |
+| **L Turns Off Encounters** | Press L to turn random battles off: you hear the game's OK sound, and the enemy at the top of the menu falls asleep. Press L again to turn them back on: you hear the error sound, and the menu shows the encounter rate of the area again. |
 | **Save and Change in Options** | Save and change party members whenever you want from the Options menu, just like at a dragon statue. No more walking back to get the character whose skill or magic you need. |
 | **Sculptor Finishes Fast** | The sculptor normally needs 10 minutes of play time to finish the statue. Now it is ready as soon as you leave town and come back. |
 | **Sort Bank Storage** | Pick Sort at the bank and the items you keep there are put in order for you. |
@@ -70,6 +70,8 @@ There are 401 mixes in all. For how cooking works and the best recipe for every 
 | ![Daiye selling fish inside a house](screenshots/07_shopkeeper.png) | ![Fish shop menu](screenshots/08_shop_menu.png) |
 | **DivideBL: the fusion scene** | **A fish at 0 HP, being reeled in** |
 | ![The scene in the fusion room](screenshots/11_fusion_scene.png) | ![Reeling in a tired fish](screenshots/12_reel.png) |
+| **Encounters on: the enemy is awake** | **Encounters off with L: it sleeps** |
+| ![Menu with the awake enemy](screenshots/14a_encounters_on.png) | ![Menu with the sleeping enemy](screenshots/14b_encounters_off.png) |
 | **The item shop, inside a house too** | **MoonDrop, cooked at last** |
 | ![Item shop tenant](screenshots/09_item_shop.png) | ![Rand obtains a MoonDrop](screenshots/10_moondrop.png) |
 
