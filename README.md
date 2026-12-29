@@ -1,7 +1,7 @@
 # Breath of Fire II (SNES) – Patcher
 
 A small Windows program that adds quality of life improvements and fixes to **Breath of Fire II** (USA, Super Nintendo).
-Tick the ones you want and it creates a patched copy of your ROM. More patches will be added over time.
+Tick the ones you want and it creates a patched copy of your ROM.
 
 | The patcher | Breath of Fire II |
 |---|---|
@@ -31,6 +31,10 @@ You can use any mix of them, or all 12 together.
 | Save and Change in Options | Change: swap party members |
 |---|---|
 | ![Options menu with Save and Change](screenshots/03_options.png) | ![Party change screen](screenshots/04_change.png) |
+
+## More to come
+
+I'll keep adding more patches in future versions.
 
 ## How to use it
 
