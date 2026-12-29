@@ -19,7 +19,7 @@ Tick the ones you want and it creates a patched copy of your ROM.
 | **Hunting - Freeze Fix** | Hunting a lot leaves leftover data behind, and the game could freeze later when a random battle started. This fixes it. |
 | **L Turns Off Encounters** | Press L and any D-pad direction to turn random battles off: you hear the game's OK sound. Do it again to turn them back on: you hear the error sound. |
 | **Save and Change in Options** | Save and change party members whenever you want from the Options menu, just like at a dragon statue. No more walking back to get the character whose skill or magic you need. |
-| **Sculptor Finishes Fast** | The sculptor normally needs 10 minutes of play time to finish the statue. Now it is ready as soon as you leave and come back. |
+| **Sculptor Finishes Fast** | The sculptor normally needs 10 minutes of play time to finish the statue. Now it is ready as soon as you leave town and come back. |
 | **Sort Bank Storage** | Pick Sort at the bank and the items you keep there are put in order for you. |
 | **TownShip - Recruit Everyone** | You can recruit every TownShip tenant in a normal game instead of having to choose between them. Together with Shopkeepers in Normal Rooms, you can have them all. |
 | **TownShip - Shopkeepers in Normal Rooms** | The weapon shop, item shop, fish shop and bank tenants were sent to a special room of their own. Now they live in the same rooms as everyone else, and their shops still work. |
@@ -31,6 +31,12 @@ You can use any mix of them, or all 12 together.
 | Save and Change in Options | Change: swap party members |
 |---|---|
 | ![Options menu with Save and Change](screenshots/03_options.png) | ![Party change screen](screenshots/04_change.png) |
+| **DivideBL: the whole fusion menu** | **Recruit Everyone: five tenants in one house** |
+| ![Fusion menu opened with a DivideBL](screenshots/05_fusion_menu.png) | ![A TownShip house with five tenants](screenshots/06_tenants.png) |
+| **The fish shop owner lives with the others** | **And the shop still works** |
+| ![Daiye selling fish inside a house](screenshots/07_shopkeeper.png) | ![Fish shop menu](screenshots/08_shop_menu.png) |
+| **The item shop, inside a house too** | |
+| ![Item shop tenant](screenshots/09_item_shop.png) | |
 
 ## More to come
 
@@ -65,7 +71,7 @@ patches change the same part of the game, a red line tells you which ones.
 ## Known issues
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
-- Tried in the game so far for v1.0: Hold B to Run, and Save and Change in Options. The game also boots and starts a new game with all 12 patches together. If another patch misbehaves, please open an [issue](../../issues).
+- Tried in the game so far for v1.0, with all 12 patches together: Hold B to Run, L Turns Off Encounters, Save and Change in Options, the DivideBL fusion menu, the sculptor, and the TownShip tenants with the weapon, item and fish shops. If another patch misbehaves, please open an [issue](../../issues).
 - **DivideBL Opens Fusion Menu:** the fusion works, but the scene in the special room where the fusion is attempted is not shown.
 - **Fishing - Fish Caught at 0 HP:** the fish jumps straight to your hand, without being reeled in.
 - The patches are for the original USA game. They are not meant for the retranslation or other hacks.
