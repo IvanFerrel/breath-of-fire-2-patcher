@@ -10,13 +10,13 @@ Tick the ones you want and it creates a patched copy of your ROM.
 ## New in v1.1
 
 - **Save and Change in Options** (fixed): if you saved inside a TownShip tenant house and loaded that save, you could not leave the house. Now you can, even with a save that was already stuck: create your ROM again with v1.1 and load the save from the game's own menu, not a save state.
-- **Cooking - MoonDrop Fix** (new): MoonDrops can be cooked at last.
+- **Cooking - MoonDrop Fix** (new): MoonDrops can be cooked at last. See [how to get them](#how-to-get-moondrops).
 
 ## Patches in v1.1
 
 | Patch | What it does |
 |---|---|
-| **Cooking - MoonDrop Fix** | The game has a MoonDrop recipe, but a small mistake made it impossible to cook. Now you can make MoonDrops, for example with 3 SprRib and 1 Dinker. |
+| **Cooking - MoonDrop Fix** | The game has a MoonDrop recipe, but a small mistake made it impossible to cook. Now you can make MoonDrops: see [how to get them](#how-to-get-moondrops). |
 | **DivideBL Opens Fusion Menu** | A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are. |
 | **Fishing - Fish Caught at 0 HP** | In the original game a fish keeps fighting at 0 HP. Now it is yours as soon as its HP reaches 0. |
 | **Full EXP for Everyone** | Each party member gets the full EXP from a battle instead of a split share. |
@@ -31,6 +31,19 @@ Tick the ones you want and it creates a patched copy of your ROM.
 | **TownShip - Shopkeepers in Normal Rooms** | The weapon shop, item shop, fish shop and bank tenants were sent to a special room of their own. Now they live in the same rooms as everyone else, and their shops still work. |
 
 You can use any mix of them, or all 13 together.
+
+### How to get MoonDrops
+
+1. Tick **Cooking - MoonDrop Fix** when you create your ROM.
+2. You need the cook in TownShip: when you choose the carpenter who builds the town, pick the one whose wife cooks.
+3. Bring one of these mixes to the cook. Each one makes a MoonDrop:
+
+| Ingredients | Where to get them |
+|---|---|
+| **2 Cond.Up + 2 Urchin** (the easy one) | Cond.Up: Hanz's shop in TownShip, 1000Z each. Urchin: item shops that also sell Worm and Shrimp for fishing, 10Z each. |
+| **3 SprRib + 1 Dinker** | SprRib: hunting. Dinker: have the cook make it with 2 Cond.Up. |
+
+Save before you cook: a dish can sometimes go wrong and turn into Charcoal.
 
 **Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. The Beak comes back after a while, even if you beat it. That is how the original game works; the patches don't change it.
 
