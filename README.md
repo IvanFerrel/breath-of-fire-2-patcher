@@ -57,6 +57,10 @@ There are 401 mixes in all. For how cooking works and the best recipe for every 
 
 **Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. The Beak comes back after a while, even if you beat it. That is how the original game works; the patches don't change it.
 
+**The six tenant houses of a TownShip, with everyone recruited: the armories, the item shop, the bank and the fish shop live with the other tenants.**
+
+![Six TownShip houses full of tenants, with the armories, the item shop, the bank and the fish shop](screenshots/13_all_tenants.png)
+
 | Save and Change in Options | Change: swap party members |
 |---|---|
 | ![Options menu with Save and Change](screenshots/03_options.png) | ![Party change screen](screenshots/04_change.png) |
