@@ -7,10 +7,16 @@ Tick the ones you want and it creates a patched copy of your ROM.
 |---|---|
 | ![The patcher window](screenshots/02_patcher.png) | ![Title](screenshots/01_title.png) |
 
-## Patches in v1.0
+## New in v1.1
+
+- **Save and Change in Options** (fixed): if you saved inside a TownShip tenant house and loaded that save, you could not leave the house. Now you can, even with a save that was already stuck: create your ROM again with v1.1 and load the save from the game's own menu, not a save state.
+- **Cooking - MoonDrop Fix** (new): MoonDrops can be cooked at last.
+
+## Patches in v1.1
 
 | Patch | What it does |
 |---|---|
+| **Cooking - MoonDrop Fix** | The game has a MoonDrop recipe, but a small mistake made it impossible to cook. Now you can make MoonDrops, for example with 3 SprRib and 1 Dinker. |
 | **DivideBL Opens Fusion Menu** | A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are. |
 | **Fishing - Fish Caught at 0 HP** | In the original game a fish keeps fighting at 0 HP. Now it is yours as soon as its HP reaches 0. |
 | **Full EXP for Everyone** | Each party member gets the full EXP from a battle instead of a split share. |
@@ -24,7 +30,7 @@ Tick the ones you want and it creates a patched copy of your ROM.
 | **TownShip - Recruit Everyone** | You can recruit every TownShip tenant in a normal game instead of having to choose between them. Together with Shopkeepers in Normal Rooms, you can have them all. |
 | **TownShip - Shopkeepers in Normal Rooms** | The weapon shop, item shop, fish shop and bank tenants were sent to a special room of their own. Now they live in the same rooms as everyone else, and their shops still work. |
 
-You can use any mix of them, or all 12 together.
+You can use any mix of them, or all 13 together.
 
 **Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. The Beak comes back after a while, even if you beat it. That is how the original game works; the patches don't change it.
 
@@ -35,8 +41,8 @@ You can use any mix of them, or all 12 together.
 | ![Fusion menu opened with a DivideBL](screenshots/05_fusion_menu.png) | ![A TownShip house with five tenants](screenshots/06_tenants.png) |
 | **The fish shop owner lives with the others** | **And the shop still works** |
 | ![Daiye selling fish inside a house](screenshots/07_shopkeeper.png) | ![Fish shop menu](screenshots/08_shop_menu.png) |
-| **The item shop, inside a house too** | |
-| ![Item shop tenant](screenshots/09_item_shop.png) | |
+| **The item shop, inside a house too** | **MoonDrop, cooked at last** |
+| ![Item shop tenant](screenshots/09_item_shop.png) | ![Rand obtains a MoonDrop](screenshots/10_moondrop.png) |
 
 ## More to come
 
@@ -71,11 +77,16 @@ patches change the same part of the game, a red line tells you which ones.
 ## Known issues
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
-- Tried in the game so far for v1.0, with all 12 patches together: Hold B to Run, L Turns Off Encounters, Save and Change in Options, the DivideBL fusion menu, the sculptor, and the TownShip tenants with the weapon, item and fish shops. If another patch misbehaves, please open an [issue](../../issues).
+- Checked for v1.1 in an emulator, with all 13 patches together: saving inside a TownShip house, loading and leaving, and cooking a MoonDrop with the TownShip cook.
+- Tried in the game for v1.0, with its 12 patches together: Hold B to Run, L Turns Off Encounters, Save and Change in Options, the DivideBL fusion menu, the sculptor, and the TownShip tenants with the weapon, item and fish shops. If another patch misbehaves, please open an [issue](../../issues).
 - **DivideBL Opens Fusion Menu:** the fusion works, but the scene in the special room where the fusion is attempted is not shown.
 - **Fishing - Fish Caught at 0 HP:** the fish jumps straight to your hand, without being reeled in.
 - The patches are for the original USA game. They are not meant for the retranslation or other hacks.
 
 ## Credits
 
-Patches by Ivan. Breath of Fire II is a game by Capcom. This is an unofficial fan project, not affiliated with Capcom.
+Patches by Ivan.
+
+The MoonDrop fix comes from the Recipe Guide (SNES) by [Zanix00](https://gamefaqs.gamespot.com/community/Zanix00) on GameFAQs. Thank you!
+
+Breath of Fire II is a game by Capcom. This is an unofficial fan project, not affiliated with Capcom.
