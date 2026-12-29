@@ -26,7 +26,7 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 
 You can use any mix of them, or all 12 together.
 
-**Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. That is how the original game works; the patches don't change it.
+**Hunting tip:** watch out for two animals. The Grizzly charges at you once you hit it, and the Beak chases you as soon as it sees you. If one touches you, a random battle starts, and even if you win it you are sent out to the world map. To keep hunting, beat them on the field first with Katt's staff, Bow's arrows or Bleu's magic. The Beak comes back after a while, even if you beat it. That is how the original game works; the patches don't change it.
 
 | Save and Change in Options | Change: swap party members |
 |---|---|
