@@ -11,7 +11,7 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 
 | Patch | What it does |
 |---|---|
-| **DivideBL Opens Fusion Menu** | Using a DivideBL item opens the fusion menu. |
+| **DivideBL Opens Fusion Menu** | A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are. |
 | **Fishing - Fish Caught at 0 HP** | A fish is caught as soon as its HP reaches 0. |
 | **Full EXP for Everyone** | Each party member gets the full EXP from a battle instead of a split share. |
 | **Hold B to Run** | Hold B while walking to move faster. |
@@ -62,6 +62,7 @@ patches change the same part of the game, a red line tells you which ones.
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
 - Tried in the game so far for v1.0: Hold B to Run, and Save and Change in Options. The game also boots and starts a new game with all 12 patches together. If another patch misbehaves, please open an [issue](../../issues).
+- **DivideBL Opens Fusion Menu:** the fusion works, but the scene in the special room where the fusion is attempted is not shown.
 - The patches are for the original USA game. They are not meant for the retranslation or other hacks.
 
 ## Credits

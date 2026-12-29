@@ -1,1 +1,1 @@
-Using a DivideBL item opens the fusion menu.
+A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are.
