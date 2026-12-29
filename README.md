@@ -22,7 +22,7 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 | **Sculptor Finishes Fast** | The sculptor normally needs 10 minutes of play time to finish the statue. Now it is ready as soon as you leave and come back. |
 | **Sort Bank Storage** | Pick Sort at the bank and the items you keep there are put in order for you. |
 | **TownShip - Recruit Everyone** | You can recruit every TownShip tenant in a normal game instead of having to choose between them. Together with Shopkeepers in Normal Rooms, you can have them all. |
-| **TownShip - Shopkeepers in Normal Rooms** | Tenants who run the shops, the fish shop or the bank were sent to a different room. Now they move into the normal one, like everyone else. |
+| **TownShip - Shopkeepers in Normal Rooms** | The weapon shop, item shop, fish shop and bank tenants were sent to a special room of their own. Now they live in the same rooms as everyone else, and their shops still work. |
 
 You can use any mix of them, or all 12 together.
 
