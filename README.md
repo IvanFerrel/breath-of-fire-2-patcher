@@ -109,7 +109,7 @@ patches change the same part of the game, a red line tells you which ones.
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
 - Checked for v1.2 in an emulator, with all 13 patches together: a DivideBL fusion with its scene inside a TownShip house, leaving the house afterwards, and reeling in fish. The reel was also tried in all 33 fishing spots of the world map; two of them had no fish.
-- DivideBL was not tried while riding something. Save before you use it.
+- DivideBL: items cannot be used while riding the whale. It was not tried on the great bird or in the flying town, so save before you use it there.
 - Checked for v1.1 in an emulator, with all 13 patches together: saving inside a TownShip house, loading and leaving, and cooking a MoonDrop with the TownShip cook.
 - Tried in the game for v1.0, with its 12 patches together: Hold B to Run, L Turns Off Encounters, Save and Change in Options, the DivideBL fusion menu, the sculptor, and the TownShip tenants with the weapon, item and fish shops. If another patch misbehaves, please open an [issue](../../issues).
 - The patches are for the original USA game. They are not meant for the retranslation or other hacks.
