@@ -21,8 +21,8 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 | **Save and Change in Options** | Save and change party members whenever you want from the Options menu, just like at a dragon statue. No more walking back to get the character whose skill or magic you need. |
 | **Sculptor Finishes Fast** | The sculptor normally needs 10 minutes of play time to finish the statue. Now it is ready as soon as you leave and come back. |
 | **Sort Bank Storage** | Pick Sort at the bank and the items you keep there are put in order for you. |
-| **TownShip - Recruit Everyone** | You can recruit every TownShip tenant instead of having to choose between them. |
-| **TownShip - Shopkeepers in Normal Rooms** | Tenants who run a shop were sent to a different room. Now they move into the normal one. |
+| **TownShip - Recruit Everyone** | You can recruit every TownShip tenant in a normal game instead of having to choose between them. Together with Shopkeepers in Normal Rooms, you can have them all. |
+| **TownShip - Shopkeepers in Normal Rooms** | Tenants who run the shops, the fish shop or the bank were sent to a different room. Now they move into the normal one, like everyone else. |
 
 You can use any mix of them, or all 12 together.
 

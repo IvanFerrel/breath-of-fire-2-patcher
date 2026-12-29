@@ -1,1 +1,1 @@
-You can recruit every TownShip tenant instead of having to choose between them.
+You can recruit every TownShip tenant in a normal game instead of having to choose between them. Together with Shopkeepers in Normal Rooms, you can have them all.
