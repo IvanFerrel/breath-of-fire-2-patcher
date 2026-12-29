@@ -1,0 +1,1 @@
+In the original game a fish keeps fighting at 0 HP. Now it stops fighting and floats: press A to reel it in.

@@ -7,18 +7,25 @@ Tick the ones you want and it creates a patched copy of your ROM.
 |---|---|
 | ![The patcher window](screenshots/02_patcher.png) | ![Title](screenshots/01_title.png) |
 
+## New in v1.2
+
+- **DivideBL Opens Fusion Menu** (improved): now you see the scene in the fusion room, and then you return to where you were.
+- **Fishing - Reel In Tired Fish** (new): it replaces Fish Caught at 0 HP. A fish at 0 HP no longer jumps to your hand: you reel it in with the rod.
+
+To update, run the program on the **original** ROM, not on a game that is already patched.
+
 ## New in v1.1
 
 - **Save and Change in Options** (fixed): if you saved inside a TownShip tenant house and loaded that save, you could not leave the house. Now you can, even with a save that was already stuck: create your ROM again with v1.1 and load the save from the game's own menu, not a save state.
 - **Cooking - MoonDrop Fix** (new): MoonDrops can be cooked at last. See [how to get them](#how-to-get-moondrops).
 
-## Patches in v1.1
+## Patches in v1.2
 
 | Patch | What it does |
 |---|---|
 | **Cooking - MoonDrop Fix** | The game has a MoonDrop recipe, but a small mistake made it impossible to cook. Now you can make MoonDrops: see [how to get them](#how-to-get-moondrops). |
-| **DivideBL Opens Fusion Menu** | A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are. |
-| **Fishing - Fish Caught at 0 HP** | In the original game a fish keeps fighting at 0 HP. Now it is yours as soon as its HP reaches 0. |
+| **DivideBL Opens Fusion Menu** | A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are, and shows the scene in the fusion room. Then you return to where you were. |
+| **Fishing - Reel In Tired Fish** | In the original game a fish keeps fighting at 0 HP. Now it stops fighting and floats: press A to reel it in. |
 | **Full EXP for Everyone** | Each party member gets the full EXP from a battle instead of a split share. |
 | **Hold B to Run** | Hold B while walking to move faster. |
 | **Hunting - Animals Don't Flee** | Animals no longer escape when they reach the edge of the screen. |
@@ -57,6 +64,8 @@ There are 401 mixes in all. For how cooking works and the best recipe for every 
 | ![Fusion menu opened with a DivideBL](screenshots/05_fusion_menu.png) | ![A TownShip house with five tenants](screenshots/06_tenants.png) |
 | **The fish shop owner lives with the others** | **And the shop still works** |
 | ![Daiye selling fish inside a house](screenshots/07_shopkeeper.png) | ![Fish shop menu](screenshots/08_shop_menu.png) |
+| **DivideBL: the fusion scene** | **A fish at 0 HP, being reeled in** |
+| ![The scene in the fusion room](screenshots/11_fusion_scene.png) | ![Reeling in a tired fish](screenshots/12_reel.png) |
 | **The item shop, inside a house too** | **MoonDrop, cooked at last** |
 | ![Item shop tenant](screenshots/09_item_shop.png) | ![Rand obtains a MoonDrop](screenshots/10_moondrop.png) |
 
@@ -93,10 +102,10 @@ patches change the same part of the game, a red line tells you which ones.
 ## Known issues
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
+- Checked for v1.2 in an emulator, with all 13 patches together: a DivideBL fusion with its scene inside a TownShip house, leaving the house afterwards, and reeling in fish. The reel was also tried in all 33 fishing spots of the world map; two of them had no fish.
+- DivideBL was not tried while riding something. Save before you use it.
 - Checked for v1.1 in an emulator, with all 13 patches together: saving inside a TownShip house, loading and leaving, and cooking a MoonDrop with the TownShip cook.
 - Tried in the game for v1.0, with its 12 patches together: Hold B to Run, L Turns Off Encounters, Save and Change in Options, the DivideBL fusion menu, the sculptor, and the TownShip tenants with the weapon, item and fish shops. If another patch misbehaves, please open an [issue](../../issues).
-- **DivideBL Opens Fusion Menu:** the fusion works, but the scene in the special room where the fusion is attempted is not shown.
-- **Fishing - Fish Caught at 0 HP:** the fish jumps straight to your hand, without being reeled in.
 - The patches are for the original USA game. They are not meant for the retranslation or other hacks.
 
 ## Credits

@@ -1,1 +1,1 @@
-A DivideBL no longer just undoes a fusion: it opens the whole fusion menu, wherever you are.
+A DivideBL opens the whole fusion menu, wherever you are, and shows the scene in the fusion room. Then you return to where you were.
