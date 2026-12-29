@@ -18,7 +18,7 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 | **Hunting - Animals Don't Flee** | Animals no longer escape when they reach the edge of the screen. |
 | **Hunting - Freeze Fix** | Hunting a lot leaves leftover data behind, and the game could freeze later when a random battle started. This fixes it. |
 | **L Turns Off Encounters** | Press L and any D-pad direction to turn random battles off: you hear the game's OK sound. Do it again to turn them back on: you hear the error sound. |
-| **Save and Change in Options** | Save the game or swap party members from the Options menu. |
+| **Save and Change in Options** | Save and change party members whenever you want from the Options menu, just like at a dragon statue. No more walking back to get the character whose skill or magic you need. |
 | **Sculptor Finishes Fast** | The sculptor finishes the work without the long wait. |
 | **Sort Bank Storage** | Lets you sort the items you keep at the bank. |
 | **TownShip - Recruit Everyone** | You can recruit every TownShip tenant instead of having to choose between them. |
