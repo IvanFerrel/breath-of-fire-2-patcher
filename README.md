@@ -17,7 +17,7 @@ Tick the ones you want and it creates a patched copy of your ROM. More patches w
 | **Hold B to Run** | Hold B while walking to move faster. |
 | **Hunting - Animals Don't Flee** | Animals no longer escape when they reach the edge of the screen. |
 | **Hunting - Freeze Fix** | Hunting a lot leaves leftover data behind, and the game could freeze later when a random battle started. This fixes it. |
-| **L Turns Off Encounters** | Press L to turn random battles off. Press L again to turn them back on. |
+| **L Turns Off Encounters** | Press L and any D-pad direction to turn random battles off: you hear the game's OK sound. Do it again to turn them back on: you hear the error sound. |
 | **Save and Change in Options** | Save the game or swap party members from the Options menu. |
 | **Sculptor Finishes Fast** | The sculptor finishes the work without the long wait. |
 | **Sort Bank Storage** | Lets you sort the items you keep at the bank. |
