@@ -116,8 +116,10 @@ patches change the same part of the game, a red line tells you which ones.
 
 ## Credits
 
-Patches by Ivan.
+Patches by Ivan Ferrel.
 
 The MoonDrop fix comes from the [Recipe Guide (SNES)](https://gamefaqs.gamespot.com/gba/550865-breath-of-fire-ii/faqs/80519) by [Zanix00](https://gamefaqs.gamespot.com/community/Zanix00) on GameFAQs, which quotes an earlier, unsigned text about the game's cooking code. The shop and recipe tips also come from that guide. Thank you!
 
-Breath of Fire II is a game by Capcom. This is an unofficial fan project, not affiliated with Capcom.
+## Legal
+
+Unofficial, free, non-commercial fan project, not affiliated with Capcom or endorsed by it. Breath of Fire II is (c) Capcom, and its names and characters belong to their owners. The game is not included: you need your own copy. Please don't sell these patches and don't share patched ROMs.
